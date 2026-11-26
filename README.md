@@ -5,13 +5,6 @@ Aplicação educacional interativa sobre a Lei de Resfriamento de Newton.
 ## Executar localmente
 Abra `index.html` diretamente no navegador. Não há dependências de build ou backend.
 
-## Publicar no Vercel
-1. Extraia o ZIP.
-2. Crie um repositório Git e envie o arquivo `index.html` para a raiz.
-3. No Vercel, selecione **Add New → Project** e importe o repositório.
-4. Como é um site estático, não precisa de build command. Deixe o output directory como `.` (raiz).
-5. Faça o deploy.
-
 ## Conteúdo
 - Dashboard térmico e simulador com parâmetros ajustáveis
 - Gráfico SVG atualizado em tempo real
